@@ -1,0 +1,12 @@
+<h1>{{ company.name }}</h1>
+<p>Founded:{{ company.founded }}</p>
+<p>CEO:{{ company.ceo }}</p>
+<p>Public Company:{{ company.public }}</p>
+<h1>Our Departments</h1>
+{% for dept in company.departments %}
+  <li>{{ dept }}</li>
+{% endfor %}
+<h1>Our Locations </h1>
+<p>Headquarters: {{ company.locations.HQ }}</p>
+<p>Branch Office: {{ company.locations.Branch }}</p>
+
